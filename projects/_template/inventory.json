@@ -1,0 +1,25 @@
+{
+  "note": "예시 값입니다. 실제 사용 전 반드시 오늘 대행사에 확인한 잔여 세대 수와 확인 시각(confirmedAt, ISO 8601·시간대 포함)으로 바꾸세요. confirmedAt에서 maxAgeHours(12시간)가 지나면 check_gate.py가 업로드를 막습니다.",
+  "totalUnits": 650,
+  "remaining": 1,
+  "confirmedAt": "2026-01-01T09:00:00+09:00",
+  "confirmedBy": "대행사 담당자",
+  "confirmedNote": "예시: 84B 타입 1세대 남음, 마지막 1세대",
+  "maxAgeHours": 12,
+  "history": [
+    {
+      "at": "2026-01-01T09:00:00+09:00",
+      "from": 2,
+      "to": 1,
+      "by": "대행사 담당자",
+      "note": "예시: 잔여 1세대 확인"
+    },
+    {
+      "at": "2025-12-31T09:00:00+09:00",
+      "from": 2,
+      "to": 2,
+      "by": "대행사 담당자",
+      "note": "예시: 잔여 2세대 확인"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "example-apartment",
+  "name": "예시 아파트 퍼스트시티",
+  "shortName": "예시 퍼스트시티",
+  "note": "예시 값입니다. 새 현장은 이 폴더를 복사해 실제 단지명·번호·해시태그·테마로 바꾸세요. 공개 저장소에는 실제 전화번호·이메일·개인 경로를 넣지 않습니다.",
+  "totalHouseholds": 650,
+  "contact": {
+    "phone": "1666-0000",
+    "bannedPhones": ["1833-0000"],
+    "descriptionFirstLine": "분양문의 1666-0000",
+    "pinnedComment": "분양 상담·방문 예약: 1666-0000"
+  },
+  "hashtags": ["#예시아파트", "#퍼스트시티", "#신축아파트", "#분양"],
+  "youtube": {
+    "categoryId": "22",
+    "defaultPrivacy": "private",
+    "publishTimeWindow": "19:00~21:00 (Asia/Seoul)",
+    "selfDeclaredMadeForKids": false
+  },
+  "gate": {
+    "maxAgeHours": 12
+  },
+  "disclosures": {
+    "paidPromotion": "본 영상은 분양 홍보를 위한 유료 광고를 포함합니다. 이미지는 CG로 실제와 다를 수 있습니다.",
+    "cgDisclaimer": "CG 이미지로 실제와 다를 수 있습니다"
+  },
+  "rounds": [
+    {
+      "id": "R1",
+      "name": "공지형 · 네이비 골드",
+      "episodes": "ep01~ep10",
+      "story": "단정한 공지 톤. 훅은 '단지명 → 잔여 {{잔여}}세대 → 키워드' 3줄. 문장은 명사형으로 짧게.",
+      "theme": {
+        "background": "#0B1B33",
+        "text": "#FFFFFF",
+        "accent": "#C9A45C",
+        "font": "Pretendard"
+      },
+      "voiceDirection": "[confident, warm announcer tone]"
+    },
+    {
+      "id": "R2",
+      "name": "질문형 · 아이보리 차콜",
+      "episodes": "ep11~ep20",
+      "story": "R1과 같은 카테고리를 질문으로 연다. 훅 1줄은 시청자 질문, 2줄은 답(단지명), 3줄은 잔여 {{잔여}}세대. 문장은 대화체.",
+      "theme": {
+        "background": "#F4F0E8",
+        "text": "#1E1E1E",
+        "accent": "#B5522B",
+        "font": "Paperlogy"
+      },
+      "voiceDirection": "[friendly, conversational, smiling]"
+    }
+  ]
+}
