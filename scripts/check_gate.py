@@ -10,7 +10,7 @@
   5. 제목·설명 등 편 JSON 어디에도 project.json의 bannedPhones가 없는지
 
 사용 예
-  python3 scripts/check_gate.py --project projects/upsung-prugio --episode ep01
+  python3 scripts/check_gate.py --project projects/example-apartment --episode ep01
   python3 scripts/check_gate.py --project projects/_template --now 2026-01-01T10:00:00+09:00
   python3 scripts/check_gate.py --project projects/_template --episode ep01 --json
 

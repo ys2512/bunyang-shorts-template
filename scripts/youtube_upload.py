@@ -19,10 +19,10 @@
     --video out/ep01.mp4 --title "예시 아파트 퍼스트시티 잔여 1세대 | 역세권 바로 옆" \\
     --description-file out/ep01_description.txt --publish-at 2026-12-23T19:30:00+09:00 --paid-promotion
 
-  python3 scripts/youtube_upload.py --project projects/upsung-prugio --episode ep01 --category 입지 \\
+  python3 scripts/youtube_upload.py --project projects/example-apartment --episode ep01 --category 입지 \\
     --video out/ep01.mp4 --title "..." --description-file out/ep01_description.txt \\
     --publish-at 2026-12-23T19:30:00+09:00 --paid-promotion \\
-    --log-csv projects/upsung-prugio/upload_log.csv
+    --log-csv projects/example-apartment/upload_log.csv
 """
 from __future__ import annotations
 

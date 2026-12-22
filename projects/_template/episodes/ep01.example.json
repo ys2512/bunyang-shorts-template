@@ -1,6 +1,6 @@
 {
   "episode": "ep01",
-  "note": "예시 편입니다. 실제 편을 만들 때는 이 파일을 ep01.json으로 복사해 문구·장면·audio.narrationRemaining을 내 현장 값으로 바꾸세요. 예시 값은 모두 가짜입니다.",
+  "note": "예시 편입니다. 실제 편을 만들 때는 이 파일을 ep01.json으로 복사해 문구·장면·audio.narrationRemaining을 내 현장 값으로 바꾸세요. 예시 값은 모두 가짜입니다. 이미지 경로는 공식 홈페이지에서 자동으로 받은 자료면 assets/auto/, 직접 넣은 자료면 assets/manual/ 아래를 씁니다. 나레이션 기본값은 피클 기본(무료) 나레이션입니다.",
   "round": "R1",
   "category": "입지",
   "keyword": "역세권 바로 옆",
@@ -38,7 +38,7 @@
       "잔여 {{잔여}}세대",
       "역세권 바로 옆"
     ],
-    "narration": "[confident, warm announcer tone] 예시 아파트 퍼스트시티, [excited, with emphasis] 잔여 {{잔여}}세대! [warm smile] 역세권 바로 옆."
+    "narration": "예시 아파트 퍼스트시티, 잔여 {{잔여}}세대! 역세권 바로 옆."
   },
   "scene2": {
     "type": "cards",
@@ -48,7 +48,7 @@
       "지하 2층~지상 29층 5개 동 650세대",
       "입주 2028년 3월 예정"
     ],
-    "narration": "[friendly and inviting] 지하 2층부터 지상 29층, 5개 동 650세대. [pleased, reassuring] 입주는 2028년 3월 예정입니다."
+    "narration": "지하 2층부터 지상 29층, 5개 동 650세대. 입주는 2028년 3월 예정입니다."
   },
   "scene3": {
     "type": "imageCaption",
@@ -65,7 +65,7 @@
       "srcH": 1800
     },
     "caption": "역세권 바로 옆",
-    "narration": "[proud, calm and confident] 역세권 바로 옆."
+    "narration": "역세권 바로 옆."
   },
   "scene4": {
     "type": "endcard",
@@ -76,7 +76,7 @@
       "분양문의 1666-0000"
     ],
     "disclaimer": "CG 이미지로 실제와 다를 수 있습니다",
-    "narration": "[excited, with emphasis] 계약 시 파격 지원! [friendly, clear] 분양문의, 일육육육, 공공공공."
+    "narration": "계약 시 파격 지원! 분양문의, 일육육육, 공공공공."
   },
   "audio": {
     "bgm": "audio/bgm.mp3",
@@ -84,11 +84,16 @@
     "bgmStart": 0,
     "bgmVolume": 0.35,
     "bgmDuckVolume": 0.14,
+    "narrationEngine": "pickle-free",
     "narrationVoice": "auto",
-    "narrationModel": "s3-pro",
-    "voiceLicense": "Fish Audio Voice Design으로 내 계정에서 생성·등록한 비공개 목소리(source=voice_design). 실제 비공개 음성 ID는 로컬 설정에만 두고 커밋하지 않는다.",
+    "voiceLicense": "피클 기본(무료) 나레이션을 기본으로 사용합니다. Fish Audio는 원하는 사람만 추가로 연결하는 선택 옵션입니다.",
     "narration": [],
     "narrationRemaining": 1,
-    "narrationVoiceKey": "vd1"
+    "fishAudioOptional": {
+      "note": "선택 옵션: 유료 고품질 TTS(Fish Audio)를 직접 연결하고 싶을 때만 사용합니다. 사용 시 .env.local의 FISH_API_KEY(주석 해제)를 넣고, 장면 narration 문장마다 [대괄호] 감정 지시를 넣습니다.",
+      "model": "s3-pro",
+      "voiceKey": "vd1",
+      "voiceLicense": "Fish Audio Voice Design으로 내 계정에서 생성·등록한 비공개 목소리(source=voice_design). 실제 비공개 음성 ID는 로컬 설정에만 두고 커밋하지 않는다."
+    }
   }
 }
