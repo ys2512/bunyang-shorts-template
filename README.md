@@ -7,6 +7,7 @@
 - Jitter 디자인 템플릿 **11종**의 모션·용도 정리 (`templates/catalog.json`)
 - 매일 반복하는 **잔여 세대·날짜·금지 번호** 안전 검사 스크립트 (`scripts/check_gate.py`)
 - 유튜브 자동/예약 업로드 스크립트 (`scripts/youtube_upload.py`)
+- 피클·AI 어시스턴트가 참고하는 **제작 스킬 4종** (`skills/`: 훅 문구·이미지 프롬프트·입지 평가·광고 카피)
 - AI 어시스턴트(피클 등)에게 그대로 읽혀도 되는 **운영 지침·제작 규칙** (`docs/`)
 
 > ⚠️ **공개 저장소입니다.** API 키, OAuth 토큰, 전화번호, 이메일, 개인 폴더 경로, 비공개 음성 ID는 절대 커밋하지 마세요. 이 저장소의 예시 값은 모두 가짜입니다(`1666-0000`, `1833-0000`, `your-api-key-here`).
@@ -124,6 +125,23 @@
 
 ---
 
+## 피클/에이전트가 참고하는 제작 스킬 4종 (`skills/`)
+
+영상을 만들 때 피클이 필요에 따라 꺼내 보는 참고 자료입니다. **초보자는 따로 읽지 않아도 됩니다.** "훅 문구를 더 세게 써 줘", "AI 배경 이미지 프롬프트 만들어 줘"처럼 부탁하면 피클이 해당 스킬을 꺼내 참고합니다.
+
+| 스킬 | 언제 쓰나 |
+| --- | --- |
+| `hook-writing` | 첫 3~5초 훅 문구를 짤 때 (15가지 훅 패턴) |
+| `image-prompt-engineering` | AI로 보조 이미지·배경을 만들 때 (프롬프트 구조·스타일 일관성) |
+| `location-scoring` | 입지 강점을 내부에서 비교·정리할 때 (점수·투자 의견은 영상에 내보내지 않음) |
+| `ad-copywriting-formulas` | 카피 구조(AIDA·PAS 등)와 제목·설명·CTA를 짤 때 |
+
+- 자세한 안내: [`skills/README.md`](skills/README.md)
+- 출처·라이선스: [`skills/NOTICE.md`](skills/NOTICE.md) (`revfactory/harness-100`, Apache-2.0)
+- **어떤 스킬을 쓰든 `3초 이후 하단 상시 번호 띠` · `엔딩 2.5초` · `사실 기반 수치`가 항상 우선**입니다.
+
+---
+
 ## 폴더 구조
 
 ```
@@ -135,6 +153,13 @@ bunyang-shorts-template/
 ├─ docs/
 │  ├─ 00_피클_운영지침_템플릿.md            ← AI 업로드 담당이 매일 따르는 운영 지침
 │  └─ 01_분양숏츠_제작규칙_및_교훈.md       ← 제작 규칙 + 핵심 18개 교훈
+├─ skills/                                ← 피클/에이전트가 참고하는 제작 스킬 4종
+│  ├─ README.md                           ← 언제 어떤 스킬을 꺼내 쓰는지
+│  ├─ NOTICE.md                           ← 출처·라이선스 (revfactory/harness-100, Apache-2.0)
+│  ├─ hook-writing/SKILL.md               ← 훅 문구 15가지 패턴
+│  ├─ image-prompt-engineering/SKILL.md   ← AI 이미지 프롬프트 가이드
+│  ├─ location-scoring/SKILL.md           ← 입지 평가 스코어카드 (기획·내부 검토용)
+│  └─ ad-copywriting-formulas/SKILL.md    ← 광고 카피 설득 공식
 ├─ templates/
 │  ├─ catalog.json                        ← Jitter 템플릿 11종 해상도/FPS/길이/용도
 │  └─ README.md                           ← 템플릿 한눈에 보기
@@ -242,11 +267,12 @@ YOUTUBE_TOKEN_FILE=token.json
 | `assets/auto/` · `assets/manual/` | 공식 홈페이지에서 내려받은 고화질 사진·모집공고 PDF는 `auto/`, 직접 찍은 사진·대행사 제공 사진·VR 캡처는 `manual/`에 둠 |
 
 ### ④ AI 어시스턴트(피클 등)에게 운영 지침 학습시키기
-AI 어시스턴트에게 이 저장소를 연결한 뒤, 아래 두 문서와 내 현장 폴더를 읽게 하세요.
+AI 어시스턴트에게 이 저장소를 연결한 뒤, 아래 문서와 내 현장 폴더를 읽게 하세요.
 
 1. `docs/00_피클_운영지침_템플릿.md` — 매일 할 일과 절대 하지 말 것
 2. `docs/01_분양숏츠_제작규칙_및_교훈.md` — 영상 제작 규칙과 교훈 18개
-3. `projects/<내_현장>/` 의 파일들
+3. `skills/README.md` — 피클/에이전트가 참고하는 제작 스킬 4종 (필요할 때 꺼내 보는 참고)
+4. `projects/<내_현장>/` 의 파일들
 
 예시 지시문:
 > "이 저장소의 `docs/00_피클_운영지침_템플릿.md`와 `docs/01_분양숏츠_제작규칙_및_교훈.md`, `projects/example-apartment/`를 읽고 내 분양 숏츠 업로드를 맡아 줘. 매일 먼저 잔여 세대 수를 물어보고, 게이트 검사를 통과한 영상만 업로드해."
